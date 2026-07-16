@@ -1,0 +1,20 @@
+# ── OS / editor cruft ────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+*~
+.idea/
+.vscode/
+.obsidian/
+
+# ── Voice / Loom transcripts: never commit ───────────────────────────
+# The system reads voice transcripts in-session and never persists them.
+# These patterns are a safety net in case one is ever saved by accident.
+**/transcripts/
+*loom*transcript*
+*_transcript.txt
+*_transcript.md
+
+# ── Local inbox staging (if you add one) ─────────────────────────────
+inputs/_inbox/*
+!inputs/_inbox/_README.md
